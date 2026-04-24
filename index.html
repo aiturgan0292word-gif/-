@@ -1,0 +1,39 @@
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интернет Магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">MY-SHOP</div>
+        <nav class="navigation">
+            <button id="btn-home" class="nav-link">Главная</button>
+            <button id="btn-cart" class="nav-link">Корзина (<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <main id="page-home" class="container">
+        <h1>Список товаров</h1>
+        <div id="product-list" class="grid"></div>
+    </main>
+
+    <main id="page-cart" class="container" style="display: none;">
+        <h1>Ваша корзина</h1>
+        <div id="cart-list" class="grid"></div>
+        
+        <div class="cart-info">
+            <div class="info-details">
+                <p>Товаров в корзине: <span id="total-count">0</span></p>
+                <p>Итоговая сумма: <span id="total-price">0</span> сом</p>
+            </div>
+            <button id="buy-button" class="btn-buy">Купить</button>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
